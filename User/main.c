@@ -15,8 +15,8 @@ int main(void)
 	ultra_Init();
 	ultra_you_Init();
 	Motor_Init();
-	Motor_SetPWM_you(82);
-	Motor_SetPWM_zuo(70);
+	// Motor_SetPWM_you(82);
+	// Motor_SetPWM_zuo(70);
 	
 
 	while (1)
@@ -48,6 +48,7 @@ int main(void)
 			you_state=0;
 		}
 		mi_gong();
+		Delay_ms(50);
 		//Motor_SetPWM_you(0);
 		//Motor_SetPWM_zuo(80);
 		
