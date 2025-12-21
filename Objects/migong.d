@@ -30,3 +30,5 @@
 .\objects\migong.o: .\Library\misc.h
 .\objects\migong.o: hardware\Motor.h
 .\objects\migong.o: hardware\ultra.h
+.\objects\migong.o: hardware\OLED.h
+.\objects\migong.o: .\System\Delay.h

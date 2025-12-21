@@ -963,7 +963,7 @@ I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
 I (hardware\PWM.h)(0x6942862C)
 F (.\hardware\Motor.h)(0x6942878A)()
-F (.\hardware\migong.c)(0x6943FEA8)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\Library -I .\User -I .\System -I .\Hardware-I.\RTE\_Target_1-I"D:\dan pian ji 32\keil\STM32F1xx_DFP\2.2.0\Device\Include"-I"D:\dan pian ji 32\ARM\CMSIS\Include"-D__UVISION_VERSION="524" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\migong.o --omf_browse .\objects\migong.crf --depend .\objects\migong.d)
+F (.\hardware\migong.c)(0x694615D2)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\Library -I .\User -I .\System -I .\Hardware-I.\RTE\_Target_1-I"D:\dan pian ji 32\keil\STM32F1xx_DFP\2.2.0\Device\Include"-I"D:\dan pian ji 32\ARM\CMSIS\Include"-D__UVISION_VERSION="524" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\migong.o --omf_browse .\objects\migong.crf --depend .\objects\migong.d)
 I (.\Start\stm32f10x.h)(0x4D783CB4)
 I (.\Start\core_cm3.h)(0x4D523B58)
 I (D:\dan pian ji 32\ARM\ARMCC\include\stdint.h)(0x588B8344)
@@ -994,8 +994,10 @@ I (.\Library\stm32f10x_wwdg.h)(0x4D783BB4)
 I (.\Library\misc.h)(0x4D783BB4)
 I (hardware\Motor.h)(0x6942878A)
 I (hardware\ultra.h)(0x6943FE3D)
+I (hardware\OLED.h)(0x616ED05C)
+I (.\System\Delay.h)(0x6130920E)
 F (.\hardware\migong.h)(0x6943FEB2)()
-F (.\User\main.c)(0x694404A6)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\Library -I .\User -I .\System -I .\Hardware-I.\RTE\_Target_1-I"D:\dan pian ji 32\keil\STM32F1xx_DFP\2.2.0\Device\Include"-I"D:\dan pian ji 32\ARM\CMSIS\Include"-D__UVISION_VERSION="524" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+F (.\User\main.c)(0x6946158A)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\Library -I .\User -I .\System -I .\Hardware-I.\RTE\_Target_1-I"D:\dan pian ji 32\keil\STM32F1xx_DFP\2.2.0\Device\Include"-I"D:\dan pian ji 32\ARM\CMSIS\Include"-D__UVISION_VERSION="524" -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
 I (.\Start\stm32f10x.h)(0x4D783CB4)
 I (.\Start\core_cm3.h)(0x4D523B58)
 I (D:\dan pian ji 32\ARM\ARMCC\include\stdint.h)(0x588B8344)
