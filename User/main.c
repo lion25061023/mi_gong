@@ -50,7 +50,7 @@ int main(void)
 			last_fast_zuo_distance=zuo_get_distance;
 			last_zuo_count++;
 			//OLED_ShowNum(1,5,last_zuo_count,3);
-			if (last_zuo_count>40)
+			if (last_zuo_count>100)
 			{
 				last_zuo_distance=zuo_get_distance;
 				last_zuo_count=0;
