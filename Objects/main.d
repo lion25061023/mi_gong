@@ -34,3 +34,4 @@
 .\objects\main.o: .\Hardware\PWM.h
 .\objects\main.o: .\Hardware\Motor.h
 .\objects\main.o: .\Hardware\migong.h
+.\objects\main.o: .\Hardware\new.h

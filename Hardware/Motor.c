@@ -1,7 +1,7 @@
 #include "stm32f10x.h"                  // Device header
 #include "PWM.h"
-// ain¿ÚÔÚa10£¬a11  bin¿ÚÔÚb10£¬b11
-//ÓÒÂÖÊÇa  ×óÂÖÊÇb
+// ainï¿½ï¿½ï¿½ï¿½a10ï¿½ï¿½a11  binï¿½ï¿½ï¿½ï¿½b10ï¿½ï¿½b11
+//ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½a  ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½b
 void Motor_Init(void)
 {
 	
@@ -25,13 +25,16 @@ void Motor_SetPWM_you(float PWM)
 	{
 		GPIO_SetBits(GPIOA, GPIO_Pin_10);
 		GPIO_ResetBits(GPIOA, GPIO_Pin_11);
+		if (PWM > 100) PWM = 100;
 		PWM_SetCompare_you(PWM);
 	}
 	else
 	{
 		GPIO_SetBits(GPIOA, GPIO_Pin_11);
 		GPIO_ResetBits(GPIOA, GPIO_Pin_10);
+		if (-PWM > 100) PWM = 100;
 		PWM_SetCompare_you(-PWM);
+
 	}
 }
 
@@ -41,13 +44,62 @@ void Motor_SetPWM_zuo(float PWM)
 	{
 		GPIO_SetBits(GPIOB, GPIO_Pin_10);
 		GPIO_ResetBits(GPIOB, GPIO_Pin_11);
+		
+		if (PWM > 100) PWM = 100;
 		PWM_SetCompare_zuo(PWM);
 	}
 	else
 	{
 		GPIO_SetBits(GPIOB, GPIO_Pin_11);
 		GPIO_ResetBits(GPIOB, GPIO_Pin_10);
+		
+		if (-PWM > 100) PWM = 100;
 		PWM_SetCompare_zuo(-PWM);
 	}
+}
+
+
+void zhi_xing(void)
+{
+	Motor_SetPWM_you(60);
+	Motor_SetPWM_zuo(60);
+}
+
+
+void tui_hou()
+{
+	Motor_SetPWM_you(-50);
+	Motor_SetPWM_zuo(-40);
+}
+void zuo_zhuan()
+{
+	Motor_SetPWM_zuo(-40);
+	Motor_SetPWM_you(60);
+}
+
+void you_zhuan()
+{
+	Motor_SetPWM_zuo(60);
+	Motor_SetPWM_you(-40);
+}
+
+
+void ting_zhi(void)
+{
+   
+    Motor_SetPWM_you(0);
+    Motor_SetPWM_zuo(0);
+}
+
+void xiao_zuo()
+{
+	Motor_SetPWM_zuo(-30);
+	Motor_SetPWM_you(60);
+}
+
+void xiao_you()
+{
+	Motor_SetPWM_you(-30);
+	Motor_SetPWM_zuo(60);
 }
 

@@ -740,6 +740,16 @@
               <FileType>5</FileType>
               <FilePath>.\hardware\migong.h</FilePath>
             </File>
+            <File>
+              <FileName>new.c</FileName>
+              <FileType>1</FileType>
+              <FilePath>.\hardware\new.c</FilePath>
+            </File>
+            <File>
+              <FileName>new.h</FileName>
+              <FileType>5</FileType>
+              <FilePath>.\hardware\new.h</FilePath>
+            </File>
           </Files>
         </Group>
         <Group>

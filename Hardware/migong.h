@@ -6,11 +6,14 @@ extern float zuo_get_distance;
 extern float you_get_distance;
 
 
-void zhi_xing(void);
+extern float last_zhong_distance;
+extern float last_zuo_distance;
+extern float last_you_distance;
 
-void tui_hou(void);
-void zuo_zhuan(void);
-void you_zhuan(void);
+extern float last_fast_zhong_distance;
+extern float last_fast_zuo_distance;
+extern float last_fast_you_distance;
+
 void mi_gong(void);
 
 #endif
